@@ -21,6 +21,7 @@ Adds every single train (including transport and water slide rides) to the f
 ### Print Debug Log | `bPrintDebugLog`
 
 ## Main Config | `tConfig`
+> ![NOTE]
 > Values set in this section are only utilised if [[Config Mode|Configuration#config-mode--econfigmode]] is set to `custom`
 
 ### 
