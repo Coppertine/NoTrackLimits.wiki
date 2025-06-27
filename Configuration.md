@@ -1,5 +1,14 @@
+Configuring NoTrackLimits is one of the main features of this mod. You can edit the `.ini` file found within `Mod_NoTrackLimits` folder as `Config.NoTrackLimits.ini`.
+
+>[!NOTE]
+> Although the file uses `.ini`, it can be opened in any text-based editor. (Visual Studio Code is recommended but not required)
+
+> [!TIP]
+> If you can not see the `.ini` extension, please enable "File Name Extensions" in the file browser.
+
 > [!TIP]
 > Values that are not numbers or `true` / `false` MUST be within quotes (`""`)
+> i.e. `"realistic"`
 
 ## Base Config
 
@@ -21,7 +30,7 @@ Adds every single train (including transport and water slide rides) to the f
 ### Print Debug Log | `bPrintDebugLog`
 
 ## Main Config | `tConfig`
-> ![NOTE]
+> [!NOTE]
 > Values set in this section are only utilised if [[Config Mode|Configuration#config-mode--econfigmode]] is set to `custom`
 
 ### 
