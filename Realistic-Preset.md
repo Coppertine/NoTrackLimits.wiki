@@ -38,7 +38,6 @@ tConfig = {
         min = -360.0,
         max = 360.0
     },
-    -- meters per second
     tBooster = {
         tAcceleration = {
             min = 1.0,
@@ -49,7 +48,6 @@ tConfig = {
             max = 80.4672
         }
     },
-    -- meters per second
     tHydraulicLaunch = {
         tAcceleration = {
             min = 1.0,
@@ -71,7 +69,7 @@ tConfig = {
         },
         tReleaseSpeed = {
             min = 0.0,
-            max = nil -- default value
+            max = nil
         },
         tReleaseAcceleration = {
             min = 1.0,
@@ -81,7 +79,7 @@ tConfig = {
     tBrakes = {
         tMinSpeed = {
             min = 0.27777777,
-            max = nil -- default value
+            max = nil
         },
         tDeceleration = {
             min = nil,
