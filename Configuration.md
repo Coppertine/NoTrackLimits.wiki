@@ -37,10 +37,10 @@ Adds every single train (including transport and water slide rides) to the f
 
 ### Appended Elements to a Tracked Ride | `tAppendedElementsToRide`
 
-### Track Length
+### Track Length | `tTrackLength`
 
-### Slope Range
+### Slope Range | `tSlopeRange`
 
-### Ride Slope Range
+### Ride Slope Range | `tRideSlopeRange`
 
-### 
+### Banking Range | `tBankingRange`
