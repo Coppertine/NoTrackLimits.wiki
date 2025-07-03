@@ -25,7 +25,9 @@ Enables / Disables the Camera Look-Ahead movement on all ride camera views. This
 ### Allow All Interchangeable Coaster Trains  | `bAllowAllInterchangableCoasterTrains`
 Default: `true`<br/>
 Values: `true` | `false`<br/>
-Adds every single train (including transport and water slide rides) to the f
+Adds every single train (including transport and water slide rides) to the list of Interchangable Coaster trains.
+> [!NOTE]
+> Requires `Interchangable Trains` to be enabled in the Planet Coaster 2 game settings.
 
 ### Print Debug Log | `bPrintDebugLog`
 
@@ -37,6 +39,8 @@ Adds every single train (including transport and water slide rides) to the f
 
 ### Appended Elements to a Tracked Ride | `tAppendedElementsToRide`
 
+### Append To Elements
+
 ### Track Length | `tTrackLength`
 
 ### Slope Range | `tSlopeRange`
@@ -44,3 +48,11 @@ Adds every single train (including transport and water slide rides) to the f
 ### Ride Slope Range | `tRideSlopeRange`
 
 ### Banking Range | `tBankingRange`
+
+### Bank Pivot Range | `tBankPivotRange`
+
+### Track Curve Range | `tCurveRange`
+
+### Booster | `tBooster`
+
+#### Acceleration | `tAcceleration`
