@@ -10,6 +10,9 @@ Configuring NoTrackLimits is one of the main features of this mod. You can edit 
 > Values that are not numbers or `true` / `false` MUST be within quotes (`""`)
 > i.e. `"realistic"`
 
+> [!TIP]
+> If you don't want to modify any of the `float` values, you can set the value to `nil` (no quotes, NOT `null`) and the mod would not modify with that value.
+
 ## Base Config
 
 ### Config Mode | `eConfigMode`<br/>
@@ -120,3 +123,19 @@ Units: `Meters per Second`
 Type: `float`<br/>
 Units: `Meters per Second`
 
+### Max Track Height | `tMaxTrackHeight`
+Type: `int`<br/>
+Unit: `Feet` (Imperial)
+
+### Car Count | `tCarCount`
+Type: `int`
+
+### Train Count | `tTrainCount`
+Type: `int`
+
+### Powered Cars | `tPoweredCars`
+#### Speed | `tSpeed`
+Type: `float`<br/>
+Unit: `Meters per Second`
+
+### Passes Through Station | `tPassesThroughStation`
