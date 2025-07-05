@@ -139,3 +139,4 @@ Type: `float`<br/>
 Unit: `Meters per Second`
 
 ### Passes Through Station | `tPassesThroughStation`
+Type: `int`
