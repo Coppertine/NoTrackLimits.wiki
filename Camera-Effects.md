@@ -1,12 +1,12 @@
 
 ## Patched trains.
 > [!IMPORTANT]
-> This can not function with `-nointro` in launch arguments.
-### List of modified trains:
-* Outermax Hydraulic Launch
+> This can not function with `-nointro` in the game's launch arguments.
+### List of modified trains through Patch Train Cameras:
+* Outamax Hydraulic Launch
 * V&N Invert 4 seater
-* Outermax Hydraulic Launch (Formula Rossa)
-* Outermax Hydraulic Launch Stock (Formula Rossa)
+* Outamax Hydraulic Launch (Formula Rossa)
+* Outamax Hydraulic Launch Stock (Formula Rossa)
 * Murphy & Son Star Loop
 * V&N Drop
 * Zephyr Junior Coaster
