@@ -44,10 +44,12 @@ Adds every single train (excluding go-karts) to the list of Interchangeable Coas
 > Values set in this section are only utilised if [[Config Mode|Configuration#config-mode--econfigmode]] is set to `custom`
 
 ### Appended Track Elements | `tAppendedElements`
+Type: `string list`<br/>
+Appends a track element to ALL tracked rides 
 
 ### Appended Elements to a Tracked Ride | `tAppendedElementsToRide`
 
-### Append To Elements
+### Append To Elements | `tAppendToElements`
 
 ### Track Length | `tTrackLength`
 Type: `float`<br/>
