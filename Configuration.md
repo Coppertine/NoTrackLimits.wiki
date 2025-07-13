@@ -11,7 +11,7 @@ Configuring NoTrackLimits is one of the main features of this mod. You can edit 
 > i.e. `"realistic"`
 
 > [!TIP]
-> If you don't want to modify any of the `float` values, you can set the value to `nil` (no quotes, NOT `null`) and the mod would not modify with that value.
+> If you don't want to modify any of the `float`/`int` values, you can set the value to `nil` (no quotes, NOT `null`) and the mod would not modify with that value.
 
 ## Base Config
 
