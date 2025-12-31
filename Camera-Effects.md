@@ -2,6 +2,9 @@
 ## Patched trains.
 > [!IMPORTANT]
 > This can not function with `-nointro` in the game's launch arguments.
+
+>  [!NOTE]
+> Due to the nature of the mod, when Cam Offsets is installed, NoTrackLimits will disable this functionality to allow Cam Offsets to handle prefab editing.
 ### List of modified trains through Patch Train Cameras:
 * Outamax Hydraulic Launch
 * V&N Invert 4 seater
