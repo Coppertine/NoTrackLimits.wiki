@@ -38,6 +38,9 @@ Adds every single train (excluding go-karts) to the list of Interchangeable Coas
 > Requires `Interchangeable Trains` to be enabled in the Planet Coaster 2 game settings.
 
 ### Print Debug Log | `bPrintDebugLog`
+Default: `false`<br/>
+Values: `true` | `false`<br/>
+Prints more verbose debug information, helpful when trying to troubleshoot what's going on. Requires a debugger mod like Kai's External Debugger or ACSEDebug
 
 ## Main Config | `tConfig`
 > [!NOTE]
