@@ -48,7 +48,7 @@ Prints more verbose debug information, helpful when trying to troubleshoot what'
 
 ### Appended Track Elements | `tAppendedElements`
 Type: `string list`<br/>
-Appends a track element to ALL tracked rides
+Appends a track element to ALL tracked rides.<br/>
 List of tracks to append are found in the [List of Elements and Rides](https://docs.google.com/spreadsheets/d/1cVSFZGFiiHsZtI_h2G3UReHZJv6u7bx1R0D0zhmEXr4/edit?gid=607079123#gid=607079123)
 
 ### Appended Elements to a Tracked Ride | `tAppendedElementsToRide`
